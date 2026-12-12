@@ -9,3 +9,11 @@ Dataset: https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
 - [x] Day 1: load data, explore, clean
 - [x] Day 2: visualisation and correlation
 - [x] Day 3: Preprocessing and train/test split
+- [ ] Day 4: Train 5 classifiers (KNN, LR, DT, SVM, RF)
+- [ ] Day 5 onwards: Cross-validation, tuning, error analysis, ROC/AUC
+
+## Tools
+Python, pandas, scikit-learn, matplotlib, seaborn, Kaggle Notebooks
+
+## Dataset
+Wisconsin Breast Cancer dataset (569 samples, 30 features)
