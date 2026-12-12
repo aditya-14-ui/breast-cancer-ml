@@ -8,3 +8,4 @@ Dataset: https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
 ## Progress
 - [x] Day 1: load data, explore, clean
 - [x] Day 2: visualisation and correlation
+- [x] Day 3: Preprocessing and train/test split
