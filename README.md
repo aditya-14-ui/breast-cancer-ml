@@ -18,3 +18,4 @@ Python, pandas, scikit-learn, matplotlib, seaborn, Kaggle Notebooks
 ## Dataset
 Wisconsin Breast Cancer dataset (569 samples, 30 features)
 - [x] Day 4: Train and compare 5 classifiers
+- [x] Day 5: Cross-validation with Pipelines
